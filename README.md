@@ -1,4 +1,4 @@
 # MCPP-Python-Assignment
-#NAME :- RAJATH RS ,
+NAME :- RAJATH RS ,
 USN :- MT26CI074 ,
 SECTION :- F .
