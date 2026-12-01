@@ -32,6 +32,3 @@ def is_even(n):
         return True
     else :
         return False    
-
-
-print(is_even(7895478))
