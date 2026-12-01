@@ -26,7 +26,7 @@ def reverse_number(n):
         rev = rev * 10 + digit
         n = n // 10
     return rev
-
+    
 def is_even(n):
     if n % 2 ==0 :
         return True
