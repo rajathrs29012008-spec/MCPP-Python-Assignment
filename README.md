@@ -1,11 +1,14 @@
 # MCPP-Python-Assignment
 NAME :- RAJATH RS ,
+
 USN :- MT26CI074 ,
+
 SECTION :- F .
 
 ## Introduction
 
-This repository contains four Python programs developed as part of my MCPP (Mathematical and Computational Programming with Python) assignment. The main objective of these programs is to understand basic Python programming concepts and learn how to apply them to solve different problems.
+This repository contains four Python programs developed as part of my MCPP (Mathematical and Computational Programming with Python) assignment. 
+The main objective of these programs is to understand basic Python programming concepts and learn how to apply them to solve different problems.
 
 Through these programs, I have practised functions, loops, conditional statements, user input, mathematical operations, pattern printing, and modules.
 
@@ -13,7 +16,8 @@ Through these programs, I have practised functions, loops, conditional statement
 
 ### Description
 
-The calculator program performs basic mathematical operations based on the user's choice. It accepts numbers from the user and calculates the result using arithmetic operators.
+The calculator program performs basic mathematical operations based on the user's choice.
+It accepts numbers from the user and calculates the result using arithmetic operators.
 
 ### Working
 
@@ -34,12 +38,16 @@ The calculator program performs basic mathematical operations based on the user'
 
 ### Learning Outcome
 
-This program helped me understand how to perform mathematical calculations using Python and how conditional statements can be used to make decisions based on user input.
+This program helped me understand how to perform mathematical calculations using Python and 
+how conditional statements can be used to make decisions based on user input.
 
 ## 2. patterns.py – Prime Number Program
 
 ### Description
-This program prints all prime numbers between 2 and 100 using nested `for` loops. It checks whether each number is divisible by any number other than 1 and itself. If a divisor is found, the `break` statement stops the inner loop. If no divisor is found, the `else` block prints the number as a prime number.
+This program prints all prime numbers between 2 and 100 using nested `for` loops. 
+It checks whether each number is divisible by any number other than 1 and itself.
+If a divisor is found, the `break` statement stops the inner loop.
+If no divisor is found, the `else` block prints the number as a prime number.
 
 ### Concepts Used
 - Nested `for` loops
@@ -50,7 +58,6 @@ This program prints all prime numbers between 2 and 100 using nested `for` loops
 - `print()` with the `end` parameter
 
 ### Sample Output
-```text
 2 , 3 , 5 , 7 , 11 , 13 , 17 , 19 , 23 , 29 ,
 31 , 37 , 41 , 43 , 47 , 53 , 59 , 61 , 67 ,
 71 , 73 , 79 , 83 , 89 , 97 ,
@@ -59,7 +66,8 @@ This program prints all prime numbers between 2 and 100 using nested `for` loops
 
 ### Description
 
-The main program demonstrates the concept of Python modules and code reusability. It imports the `mymath.py` module and uses the functions defined inside it.
+The main program demonstrates the concept of Python modules and code reusability.
+It imports the `mymath.py` module and uses the functions defined inside it.
 
 ### Working
 
@@ -79,25 +87,29 @@ The main program demonstrates the concept of Python modules and code reusability
 
 ### Learning Outcome
 
-This program helped me understand how Python modules work and how functions written in one file can be reused in another file without rewriting the same code.
+This program helped me understand how Python modules work and
+how functions written in one file can be reused in another file without rewriting the same code.
 
 ## 4. Mathematical Module (`mymath.py`)
 
 ### Description
 
-The `mymath.py` file is a user-defined Python module containing mathematical functions. These functions can be imported and used in other Python programs.
+The `mymath.py` file is a user-defined Python module containing mathematical functions.
+These functions can be imported and used in other Python programs.
 
 ### Functions
 
 **1. Factorial**
 
-The factorial function calculates the factorial of a given non-negative integer. It uses multiplication and repetition to calculate the result.
+The factorial function calculates the factorial of a given non-negative integer.
+It uses multiplication and repetition to calculate the result.
 
 For example, the factorial of 5 is 120.
 
 **2. Prime Number**
 
-The prime number function checks whether a given number is prime or not. A prime number is a number greater than 1 that has exactly two factors: 1 and itself.
+The prime number function checks whether a given number is prime or not.
+A prime number is a number greater than 1 that has exactly two factors: 1 and itself.
 
 **3. Reverse Number**
 
@@ -122,7 +134,8 @@ for example, if the input is 4, then program gives its prime number
 
 ### Learning Outcome
 
-This program helped me understand how to create my own Python module and define reusable functions for different mathematical operations.
+This program helped me understand how to create my own Python module and
+define reusable functions for different mathematical operations.
 
 ## Technologies Used
 
@@ -158,9 +171,13 @@ python main.py
 
 ## Overall Learning Outcome
 
-By completing this assignment, I gained practical experience in Python programming. I learned how to accept user input, perform mathematical operations, use loops to generate patterns, define functions, and create user-defined modules.
+By completing this assignment, I gained practical experience in Python programming.
+I learned how to accept user input, perform mathematical operations,
+use loops to generate patterns, define functions, and create user-defined modules.
 
-This assignment also improved my understanding of logical thinking, problem-solving, and code reusability. It provided a foundation for learning more advanced programming concepts in the future.
+This assignment also improved my understanding of logical thinking, 
+problem-solving, and code reusability. 
+It provided a foundation for learning more advanced programming concepts in the future.
 
 ---
 
